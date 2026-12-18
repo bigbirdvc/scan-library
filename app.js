@@ -110,7 +110,7 @@ function series(start=0){
  go(start)
 }
 function choose(k,start=0){
- id=k;exam=exams[k];$('mobile').value=k;
+ id=k;exam=exams[k];renderSummary(exam.date);$('mobile').value=k;
  history.replaceState(null,'','#exam-'+(k+1));document.title=exam.title+' · Slice';
  Array.from($('library').children).forEach((b,i)=>b.className=i===k?'active':'');
  $('title').textContent=exam.title;$('date').textContent=date(exam)+'  ·  '+exam.date.slice(11).replaceAll('.',':')+'  ·  '+fmt(exam.images.length)+' images';
