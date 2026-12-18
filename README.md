@@ -2,7 +2,7 @@
 
 [Open the imaging library](https://bigbirdvc.github.io/scan-library/)
 
-This public archive contains eight exams. All files are accessible without a login, including original medical records that may contain personal information.
+The viewer displays the three 2026 exams. The public repository still contains all eight exams. All files are accessible without a login, including original medical records that may contain personal information.
 
 Select an exam, then drag the slider, use the arrow keys, or enter an image number. Play steps through images automatically. The series menu narrows the selection. **Copy image link** points to the selected image in the full exam.
 

@@ -7,7 +7,6 @@ const summaries = {
    'The report mentions a microbleed in the right thalamus and a possible small calcium deposit near the left parietal lobe. Both hippocampi appeared normal. The report does not establish where seizures start or whether either nodule causes them.'
   ],
   note:['For neurology review','The radiologist could not fully rule out tuberous sclerosis in connection with the second nodule. This is a possibility, not a diagnosis. Ask whether the stable findings warrant further assessment or surveillance.'],
-  link:['Compare the 2024 MRI','#exam-7']
  },
  '2026-10-01 14.32.04': {
   title:'A 5 mm spot overlaps a rib on the right',
@@ -16,7 +15,6 @@ const summaries = {
    'Heart size and lung blood vessels appeared normal. The surgical wires were intact. No fluid around the lungs or collapsed lung was seen.'
   ],
   note:['Follow-up recommended','The radiologist suggested considering a low-dose chest CT. If this has not been addressed, ask the treating clinician to review the earlier X-ray and whether the same-day cardiac CT covered this area well enough.'],
-  link:['Compare the 2024 X-ray','#exam-8'],
   reference:['Chest CT guidance','https://www.radiologyinfo.org/en/info/acs-incidental-pulmonary-nodule']
  },
  '2026-10-01 12.10.19': {

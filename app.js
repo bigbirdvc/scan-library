@@ -140,7 +140,9 @@ function list(){
  $('pages').textContent=rows.length?fmt(a+1)+'–'+fmt(end)+' of '+fmt(rows.length):'No matching files';$('back').disabled=!page;$('more').disabled=end>=rows.length
 }
 async function init(){
- exams=await (await fetch('library.json')).json();
+ const archive=await (await fetch('library.json')).json();
+ // Keep the original numbered asset directories and share links for the first three exams.
+ exams=archive.slice(0,3);
  $('count').textContent=exams.length;$('totals').textContent=fmt(exams.reduce((a,e)=>a+e.images.length,0))+' images · '+fmt(exams.reduce((a,e)=>a+e.files.length,0))+' files';
  exams.forEach((e,k)=>{
  const b=button('',()=>{choose(k);window.scrollTo(0,0)}),img=el('img',''),label=el('div','');img.alt='';
