@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Slice · Imaging library</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap"><strong><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M2 10L16 3 30 10 16 17Z" fill="#214e49"/><path d="M2 16L16 23 30 16M2 22L16 29 30 22"/></svg> Slice</strong><span>Imaging library</span><button id="share">Copy image link</button></div></header>
+<main class="wrap">
+<aside><div class="line"><h2>Exams</h2><small id="count"></small></div><nav id="library"></nav><select aria-label="Choose exam" id="mobile"></select><p id="totals"></p></aside>
+<article hidden>
+<div class="line heading"><div><h1 id="title"></h1><div id="date"></div></div><div class="actions"><button id="report">View report ↗</button><button class="primary" id="zip">Download ZIP</button></div></div>
+<section id="viewer">
+<div class="line tools"><select id="series" aria-label="Series"></select><span id="position"></span><button id="expand" aria-label="Toggle large viewer" title="Toggle large viewer">⛶</button></div>
+<div id="screen"><img id="scan" alt="Selected image"><span id="loading" role="status"></span><span id="meta"></span></div>
+<div class="controls"><button id="prev" aria-label="Previous image">‹</button><button id="play" aria-label="Play or pause">▶</button><button id="next" aria-label="Next image">›</button><input type="range" id="slider" aria-label="Image number" min="1" value="1"><input type="number" id="jump" aria-label="Go to image" min="1" value="1"></div>
+<div id="strip"></div>
+</section>
+<div class="line hint"><span>Drag the slider <span class="keys">or use ← → to browse</span></span><div class="actions"><button id="dicom">DICOM ↓</button><button id="save">JPEG ↓</button></div></div>
+<section class="files"><div class="line"><h2>Exam files <small id="n"></small></h2><input type="search" placeholder="Search files" aria-label="Search files" id="search"></div>
+<div id="filters"></div><div id="rows"></div><div class="line pages"><span id="pages"></span><button id="back">Previous</button><button id="more">Next</button></div></section>
+<footer>Public archive · JPEG previews are for browsing. Use the original DICOM files for clinical review.</footer>
+</article>
+<div id="notice" role="status">Loading library…</div>
+</main>
+<script src="app.js"></script>
+</html>
